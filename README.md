@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi everyone, I'm Corgi521 🔧
 
-<!--
-**Corgi521/Corgi521** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer. There is always a bug.
 
-Here are some ideas to get you started:
+I'm a full-stack developer. Code is poetry. Writing from Philadelphia, US.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 🧪 Exploring performance
+- 📚 Learning TypeScript and OCaml
+- 📍 Around Philadelphia, US
+
+## Spoken languages
+
+- Conversational Swedish
+
+## About me
+
+- ⚡ Never far from meditation
+- 📍 Based in Philadelphia, US
+
+_Happy coding!_
